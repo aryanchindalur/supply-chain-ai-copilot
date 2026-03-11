@@ -1,0 +1,31 @@
+Order ID,Order Date,Ship Date,Delivery Date,Warehouse,Product,Quantity,Carrier,Destination,Status
+ORD-1001,2026-02-01,2026-02-07,2026-02-22,Mumbai WH,Laptop,8,Delhivery,Delhi,Delivered
+ORD-1002,2026-02-02,2026-02-08,2026-03-04,Mumbai WH,Laptop,14,BlueDart,Mumbai,Delivered
+ORD-1003,2026-02-03,2026-02-03,2026-02-06,Delhi WH,Mouse,7,Ecom Express,Hyderabad,Delivered
+ORD-1004,2026-02-04,2026-02-05,2026-02-22,Delhi WH,Mouse,14,DTDC,Pune,Delivered
+ORD-1005,2026-02-05,2026-02-10,2026-02-09,Bengaluru WH,SSD,13,BlueDart,Chennai,Delivered
+ORD-1006,2026-02-12,2026-02-16,2026-02-19,Mumbai WH,Headphones,18,BlueDart,Kolkata,Delivered
+ORD-1007,2026-02-03,2026-02-07,2026-02-10,Bengaluru WH,SSD,7,BlueDart,Mumbai,Delivered
+ORD-1008,2026-02-22,2026-02-23,2026-02-26,Mumbai WH,Monitor,4,Ecom Express,Pune,Delivered
+ORD-1009,2026-02-15,2026-02-20,2026-02-23,Delhi WH,Tablet,12,Delhivery,Pune,Delivered
+ORD-1010,2026-02-23,2026-02-28,2026-03-01,Delhi WH,Webcam,8,Delhivery,Ahmedabad,Delivered
+ORD-1011,2026-02-13,2026-02-15,2026-02-20,Delhi WH,Tablet,2,Delhivery,Mumbai,Delivered
+ORD-1012,2026-02-26,2026-02-28,2026-03-04,Bengaluru WH,Mouse,7,DTDC,Hyderabad,Delivered
+ORD-1013,2026-02-21,2026-02-24,2026-02-28,Hyderabad WH,Keyboard,9,Delhivery,Hyderabad,Delivered
+ORD-1014,2026-02-24,2026-02-28,2026-03-05,Bengaluru WH,SSD,14,Ecom Express,Chennai,Delivered
+ORD-1015,2026-02-08,2026-02-09,2026-02-14,Hyderabad WH,Mouse,2,BlueDart,Bengaluru,Delivered
+ORD-1016,2026-02-21,2026-02-22,2026-02-26,Mumbai WH,Router,13,Ecom Express,Pune,Delivered
+ORD-1017,2026-02-18,2026-02-24,2026-02-25,Mumbai WH,Webcam,9,DTDC,Delhi,Delivered
+ORD-1018,2026-02-10,2026-02-13,2026-02-15,Hyderabad WH,Laptop,9,Delhivery,Delhi,Delivered
+ORD-1019,2026-02-21,2026-02-23,2026-02-28,Delhi WH,Keyboard,12,Delhivery,Mumbai,Delivered
+ORD-1020,2026-02-20,2026-02-22,2026-02-26,Mumbai WH,Mouse,12,DTDC,Hyderabad,Delivered
+ORD-1021,2026-02-02,2026-02-03,2026-02-08,Mumbai WH,Mouse,16,BlueDart,Bengaluru,Delivered
+ORD-1022,2026-02-05,2026-02-10,2026-02-14,Delhi WH,Printer,17,Ecom Express,Hyderabad,Delivered
+ORD-1023,2026-02-18,2026-02-24,2026-02-26,Bengaluru WH,Router,12,Ecom Express,Ahmedabad,Delivered
+ORD-1024,2026-02-04,2026-02-05,2026-02-07,Mumbai WH,Tablet,1,Delhivery,Hyderabad,Delivered
+ORD-1025,2026-02-01,2026-02-01,2026-02-02,Delhi WH,Mouse,2,DTDC,Delhi,Delivered
+ORD-1026,2026-02-17,2026-02-18,2026-02-21,Hyderabad WH,Monitor,18,Delhivery,Ahmedabad,Delivered
+ORD-1027,2026-02-08,2026-02-14,2026-02-18,Hyderabad WH,Monitor,4,BlueDart,Kolkata,Delivered
+ORD-1028,2026-02-12,2026-02-15,2026-02-19,Hyderabad WH,Laptop,4,BlueDart,Kolkata,Delivered
+ORD-1029,2026-02-24,2026-02-26,2026-02-27,Delhi WH,Monitor,7,Ecom Express,Bengaluru,Delivered
+ORD-1030,2026-02-14,2026-02-15,2026-02-18,Hyderabad WH,Monitor,3,Ecom Express,Delhi,Delivered
